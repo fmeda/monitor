@@ -1,0 +1,25 @@
+NETWORK YARD MONITORING TOOL v3.2
+=================================
+
+Ferramenta de monitoramento analítico para ambientes corporativos.
+
+CAPACIDADES:
+- Ping múltiplo
+- Latência média
+- Jitter
+- Percentil P95
+- Packet Loss
+- Health Score
+- Exportação CSV
+- Histórico SQLite
+- Banner profissional
+- CLI estruturada
+
+UTILIZAÇÃO:
+python monitor.py 192.168.1.0/24
+python monitor.py 10.0.0.0/16 --threads 50 --timeout 2000
+
+ARQUIVOS GERADOS:
+- report_v3.csv
+- network_history.db
+- network_monitor.log
